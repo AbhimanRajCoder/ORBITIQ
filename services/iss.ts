@@ -1,7 +1,7 @@
 import { ISSLocationResponse, AstronautResponse, ISSPosition } from '@/types';
 
-const ISS_API_URL = 'http://api.open-notify.org/iss-now.json';
-const ASTRONAUTS_API_URL = 'http://api.open-notify.org/astros.json';
+const ISS_API_URL = '/api/iss';
+const ASTRONAUTS_API_URL = '/api/astronauts';
 
 export async function fetchISSPosition(): Promise<ISSPosition> {
   const response = await fetch(ISS_API_URL, { cache: 'no-store' });
